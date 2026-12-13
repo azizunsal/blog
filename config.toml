@@ -43,6 +43,12 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
   identifier = "categories"
   url = "/categories/"
 
+[[menu.main]]
+  name = "Photography"
+  weight = 50
+  identifier = "photography"
+  url = "https://azizunsal.github.io/photography/"
+
 [params]
   version = "4.x"
   debug = false             # If true, load `eruda.min.js`. See https://github.com/liriliri/eruda
